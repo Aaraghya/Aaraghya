@@ -35,10 +35,10 @@ $ Community Work ˎˊ˗
 
 ```
 ---
-## 2026, wrapped
-
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Aaraghya&theme=0)](https://git-wrapped.com/profiles/Aaraghya)
-
+## °‧ 𓆝 the commit stream
+<div align="center">
+  <img src="nagare/nagare.svg" width="100%" alt="GitHub activity river"/>
+</div>
 ---
 ## ٠࣪⭑ curious?
 <div align="center">
