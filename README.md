@@ -39,6 +39,7 @@ $ Community Work ˎˊ˗
 <div align="center">
   <img src="nagare/nagare.svg" width="100%" alt="GitHub activity river"/>
 </div>
+
 ---
 ## ٠࣪⭑ curious?
 <div align="center">
