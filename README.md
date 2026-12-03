@@ -46,6 +46,8 @@ $ Community Work ˎˊ˗
   <a href="./assets/Aaraghya_CV.pdf">
     <img src="https://img.shields.io/badge/RESUME-View%20PDF-905F66?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View my CV"/>
   </a>
+  
+  ![Profile Views](https://komarev.com/ghpvc/?username=Aaraghya&color=ff69b4&style=for-the-badge)
 </div>
 
 ---
