@@ -43,7 +43,7 @@ $ Community Work ˎˊ˗
 ---
 ## ٠࣪⭑ curious?
 <div align="center">
-  <a href="./assets/Aaraghya_Bhatnagar_CV.pdf">
+  <a href="./assets/Aaraghya_CV.pdf">
     <img src="https://img.shields.io/badge/RESUME-View%20PDF-905F66?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View my CV"/>
   </a>
 </div>
