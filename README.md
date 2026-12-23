@@ -46,7 +46,7 @@ $ Community Work ˎˊ˗
   <a href="https://aaraghya.is-a.dev/">
     <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Site-905F66?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio"/>
   </a>
-  <a href="./assets/Aaraghya_CV.pdf">
+  <a href="./assets/Aaraghya_Resume.pdf">
     <img src="https://img.shields.io/badge/RESUME-View%20PDF-905F66?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View my CV"/>
   </a>
   
