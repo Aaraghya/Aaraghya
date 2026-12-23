@@ -6,6 +6,8 @@
 
 <p align="center">
   <code>turning coffee into commits ⋆☕︎˖</code>
+  <a href="https://aaraghya.is-a.dev/">portfolio ↗</a>
+
 </p>
 
 <img width="500" alt="Retro computer with a cat" src="https://raw.githubusercontent.com/Aaraghya/Aaraghya/main/assets/cat.jpg" />
