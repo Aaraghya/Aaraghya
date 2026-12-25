@@ -8,7 +8,7 @@
   <code>turning coffee into commits ⋆☕︎˖</code>
 </p>
 
-<img width="500" alt="Retro computer with a cat" src="https://raw.githubusercontent.com/Aaraghya/Aaraghya/main/assets/cat.jpg" />
+<img width="500" alt="Ice Flower GIF" src="https://raw.githubusercontent.com/Aaraghya/Aaraghya/main/assets/flower.gif" />
 
 </div>
 
