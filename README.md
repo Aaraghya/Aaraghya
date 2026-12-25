@@ -6,6 +6,8 @@
 
 <img width="500" alt="Ice Flower GIF" src="https://raw.githubusercontent.com/Aaraghya/Aaraghya/main/assets/flower.gif" />
 
+i'm a 19 yr old CSE Student with an interest in systems engineering. 
+
 </div>
 
 ---
